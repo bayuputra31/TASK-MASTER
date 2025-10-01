@@ -1,0 +1,72 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+  background-color: #000000;
+  color: #e0e0e0;
+}
+
+.navbar, footer {
+  background-color: #000000 !important;
+}
+
+.hero {
+  height: 100vh;
+  background: #000000;
+}
+
+.hero h1, .hero p {
+  color: #ffffff;
+}
+
+.btn-primary {
+  background-color: #0d6efd; 
+  border-color: #0d6efd;
+  transition: transform 0.3s;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+  background-color: #0b5ed7; 
+  border-color: #0b5ed7;
+}
+
+.card {
+  background-color: #1a1a1a;
+  border: none;
+  color: #e0e0e0;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+.card i {
+  color: #0d6efd;
+  transition: transform 0.3s;
+}
+
+.card:hover i {
+  transform: rotate(15deg) scale(1.2);
+}
+
+input.form-control {
+  background-color: #2c2c2c;
+  color: #ffffff;
+  border: 1px solid #444;
+}
+
+input.form-control::placeholder {
+  color: #bbbbbb;
+}
+
+.accordion-button {
+  background-color: #2c2c2c;
+  color: #e0e0e0;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #0d6efd;
+  color: #ffffff;
+}
